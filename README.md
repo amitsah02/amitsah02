@@ -104,6 +104,12 @@ Currently learning: **Next.js**.
 
 ---
 
+### Education
+
+**B.Tech in Computer Science and Engineering**, Rungta College of Engineering and Technology, Bhilai (2022 to 2026). CGPA: **7.61**
+
+---
+
 ### Where I've worked and learned
 
 - **Process Engineer Intern**, NewJaisa Technology, Bengaluru (2026): ERP-based processes and root cause analysis.
